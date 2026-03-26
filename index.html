@@ -1,0 +1,137 @@
+<html>
+    <head>
+        <meta charset="utf-8"/>
+        <link rel="stylesheet" href="style.css"/>
+        <style>
+            h1{color:#2d7087; margin-left: 1.5ex;}
+            h2{color:lightcyan; text-decoration: underline;}
+        </style>
+        <link rel="icon" type="image/svg+xml" href="https://museum.cs.auckland.ac.nz/MuseumRed.svg" /> 
+        <script src="script.js"  defer="defer"></script>
+    </head>
+    <body>
+        <h1 class="title"> Bob Duran Museum of Computing</h1>
+        <header class="header"><nav>
+            <span class = "headerItem"><a data-target="home" >Home</a></span>
+            <span class = "headerItem"><a data-target="artefacts">Artefacts</a></span>
+            <span class = "headerItem"><a data-target="register">Register</a></span>
+            <span class = "headerItem"><a data-target="gb">Guest Book</a></span>
+            <span class = "headerItem"><a data-target="events">Events</a></span>
+            <span class = "headerItem"><a data-target="visits">Visits</a></span>
+        </nav></header>
+        
+
+        <main>
+            <section id="home" class="active">
+                <h1>About</h1>
+
+                <div id="about-text" class="text"></div>
+            </section>
+
+            <section id="artefacts">
+                <h1>Artefacts</h1>
+                <input style="margin: 2ex; border-color: #2d7087; border-radius: 5px; width:fit-content"type="text" id="search-box" placeholder="Search Artefacts...">
+                <div id="artefact-data" class = "artefact-flex"></div>
+                </div>
+            </section>
+
+            <section id="register">
+                <h1> Register</h1>
+                <div class="register">
+                    <label> Username: <input id="username" type="text" class="input" required/></label>
+                    <label> Password: <input id = "password" type="password" class="input" required/></label> 
+                    <div class="button">
+                        <button type = "button" id="register-button">Register</button>
+                        <p id="register-message"></p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="gb">
+                <h1> Guestbook</h1>
+                <p style="margin:20px;">Please enter any comments below:</p>
+                <textarea id="comments" type="text" class="comment-input" placeholder="Enter your comment..."></textarea>
+                <div class ="button">
+                <button type = "button" id="comment-button">Post comment</button>
+                </div>
+
+                <dialog id="login-dialog">
+                    <form method="dialog" id="login-form">
+                        <div style="text-align: right;">
+                            <button type="button" id="login-close" class="close-button">x</button>
+                        </div>
+
+                        <div style = "width: 500px; padding:15px;">
+                        <label for="login-username">Username: </label>
+                        <input type="text" id="login-username" required style="width: 100%;"> 
+                        </div>
+
+                        <div style = "width: 500px;padding:20px">
+                        <label for="login-password" >Password: </label>
+                        <input type="password" id="login-password" required style="width:100%;"> 
+                        </div>
+
+                        <div style="margin-top:1em; text-align: center;">
+                            <button id="login-submit" type="button" class="login-button">Login</button>
+                        </div>
+                        
+                    </form>
+                </dialog>
+
+                <dialog id = "display-comment">
+                    <form method="dialog">
+                        <div style = "color:#2d7087"> <p id="thank-you-message"></p></div>
+                        <div style = "text-align: center; color:rgb(166, 255, 34)"><button type="ok">ok</button></div>
+                    </form>
+                </dialog>
+                
+                <!-- frame to display the recent comment-->
+                <h4 style="margin-left:20px; text-decoration: underline; color:#2d7087">Recent Comments (Moderated)</h4>
+                <iframe
+                title="Recent Comments(Moderated)"
+                    src = " https://cws.auckland.ac.nz/museum/api/Comments"
+                    width="90%"
+                    height = "300px"
+                    style="margin-left: 20px; border:none;"
+                ></iframe>
+            </section>
+
+
+            <section id="events">
+                <h1>Events</h1>
+                <div id="event-data" class = "event-flex"></div>
+            </section>
+
+
+            <section id = "visits">
+                <h1>Visits</h1>
+                <p style= "margin: 20px; padding: 10px; color:#2d7087; background-color:#abd3e0; border-radius: 5px;"> This summary graph shows the number of visitors to the museum per day. It displays both the total number of visitors and the 
+                    amount of first time visitors per day. 
+                </p>
+                <svg viewBox = "0 0 800 400">
+                    <text x="-200" y="30" transform="rotate(-90)" text-anchor="middle" font-size="18px">Number of Visitors</text>
+                    <text x ="350" y = "400" font-size="20px">Date</text>
+                    <svg id="visits-graph" width = "750" height = "400"></svg>
+                
+                    <div id = "legend"></div>
+                    <h3 style = "margin-left: 20px; color:#143f4e">Raw Data</h3>
+                    <div style = "max-width: 100%; overflow-x: auto;">
+                        <pre id = "raw-data" style = "margin-left: 20px;"></pre>
+                    </div>
+                </svg>
+               
+
+            </section>
+        </main>
+
+        
+    </body>
+
+    <footer>
+        <hr style = "width: 80%">
+        <p style = "text-align: center;" >1.0.0 (Kumeū)</p>
+    </footer>
+
+
+
+</html>

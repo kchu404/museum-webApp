@@ -1,0 +1,169 @@
+body{
+    background-color: #f4ffff;
+}
+section{
+    display:none;
+}
+section.active{
+    display: block;
+}
+
+nav a{
+    cursor:pointer;
+    caret-color: pink;
+    
+}
+.title{
+    text-align: center;
+}
+
+.header{
+    text-align: center;
+}
+.headerItem{
+    margin:0.5ex;
+    padding: 2ex;
+    text-align:center;
+}
+.headerItem a{
+    text-decoration: none;
+    color:#52a8c5;
+}
+.text{
+    margin:2ex;
+    padding:1.5ex;
+    background-color:#52a8c5 ;
+    color: #f4ffff;
+    border-radius: 15px;
+}
+
+.artefact-flex{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #52a8c5 ;
+    margin:2ex;
+    padding:1.5ex;
+    border-radius: 10px;
+    color: black;
+    justify-content:space-evenly;
+}
+.artefact-card{
+    width: 250px;
+    background-color: aliceblue;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-content: center;
+    margin: 10px;
+    padding: 20px;
+    flex: 0 0 auto;
+    border-radius: 5px;
+}
+
+.artefact-card img{
+    width: 200px;
+    height: 200px;
+    border-radius: 1px;
+}
+.input{
+    width: 100%;
+}
+
+
+.register{
+
+    margin: auto;
+    width:70%;
+    height:130px;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #52a8c5;
+    color:#f4ffff;
+
+    
+}
+
+.button{
+    margin-top:10px;
+    text-align: center;
+
+}
+
+.comment-input{
+    margin-left:20px;
+    width:95%;
+    height: 200px;
+    
+}
+
+.login{
+    width:400px;
+    height:90px;
+    padding:20px;
+    background-color:rgb(167, 183, 197);
+    border-color:rgb(77, 78, 79);
+    border-style: solid;
+    border-width: 2px;
+}
+
+.login-input{
+    width:70%;
+}
+
+.close-button{
+    color: black;
+    background-color: rgb(202, 88, 88);
+    border-color: rgb(153, 68, 68);
+    text-decoration: solid;
+}
+.login-button{
+    color:black;
+    background-color: rgba(153, 255, 93, 0.798);
+    border-color: rgb(111, 165, 29)
+}
+
+.event-flex{
+    margin: 20px;
+    gap: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.event-card{
+    border: 1px solid lightcyan;
+    padding: 20px;
+    width: 300px;
+    background-color: #b0e6f8;
+    border-radius: 10px;
+    color:#134b5e
+
+}
+
+
+#legend{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.legend-item{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.legend-color{
+    display: inline-block;
+    width: 40px;
+    height: 5px;
+    margin-right: 8px;;
+    vertical-align: middle;
+}
+
+#raw-data{
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
